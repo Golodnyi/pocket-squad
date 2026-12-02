@@ -67,6 +67,7 @@
         tg.MainButton.hide();
 
         const gameScript = document.createElement('script');
+        gameScript.type = 'module';
         gameScript.src = 'https://golodnyi.github.io/pocket-squad/dist/game.js';
         gameScript.onload = function() {
             setTimeout(() => {
