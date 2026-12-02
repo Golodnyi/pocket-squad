@@ -1,0 +1,32 @@
+{
+  "name": "pocket-squad",
+  "screen": {
+    "width": 720,
+    "height": 1280,
+    "fit": "letterbox",
+    "background": "#182033",
+    "pixelArt": true
+  },
+  "seed": 31850,
+  "backgroundPolicy": "pause",
+  "packs": [
+    {
+      "id": "core-2d"
+    },
+    {
+      "id": "ui-skins"
+    },
+    {
+      "id": "save",
+      "options": {
+        "namespace": "pocket-squad"
+      }
+    },
+    {
+      "id": "world-topdown"
+    },
+    {
+      "id": "steering"
+    }
+  ]
+}

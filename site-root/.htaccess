@@ -1,0 +1,11 @@
+# Загрузите этот файл в корень сайта smar1kyand.temp.swtest.ru/
+# Через FTP или файловый менеджер хостинга
+
+DirectoryIndex telegram/index.php
+Options -Indexes
+
+<FilesMatch "\.(js|wasm|html|json|css|png|jpg|svg)$">
+    <IfModule mod_headers.c>
+        Header set Access-Control-Allow-Origin "*"
+    </IfModule>
+</FilesMatch>

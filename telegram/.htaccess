@@ -1,0 +1,8 @@
+DirectoryIndex telegram/index.php
+Options -Indexes
+
+<FilesMatch "\.(js|wasm|html|json|css|png|jpg|svg)$">
+    <IfModule mod_headers.c>
+        Header set Access-Control-Allow-Origin "*"
+    </IfModule>
+</FilesMatch>
