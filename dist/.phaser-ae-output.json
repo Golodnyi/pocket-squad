@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "files": {
+    "build.json": "f62253d0daa2398016ef3c4937241210863c1f9a45cdf4466564c3ca73e14aff",
+    "game.js": "7f4a6352a197a5014606fbcc2b27e2121c037e6d279cd530ed6ed3813be646cb",
+    "index.html": "69c04027460f45254b6ad58c183cd4f243adca943744fdc9fe419a0be6240ffe",
+    "text-shaper.wasm": "67cf5be0116894e5b38038ddbd4fc9b0bf979317b3ecdbd0ece2d67edc960f7d"
+  }
+}
